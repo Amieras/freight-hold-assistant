@@ -1,0 +1,33 @@
+.env
+*.key
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+node_modules/
+runtime/
+data/
+exports/
+company_files/
+index/
+vault/
+*.eml
+*.pdf
+*.xlsx
+*.db
+*.sqlite*
+logs/raw/
+freight-forwarder-image.tar
+.DS_Store
+
+# Environment files
+.env.*
+!.env.example
+
+# Python and test outputs
+.coverage
+htmlcov/
+.mypy_cache/
+*.log

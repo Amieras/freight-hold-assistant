@@ -1,0 +1,15 @@
+flowchart TD
+  A[Legacy screens and permitted exports] --> B[Local parser: email, CSV, XLSX, PDF, OCR]
+  C[Company procedures and closed cases] --> B
+  B --> D[Privacy gateway: text masking]
+  D --> E[Shipment evidence store]
+  D --> F[Current procedure and historical case retrieval]
+  G[Telegram simulator] --> H[Chat-to-customer verification]
+  H --> I[Ticket queue]
+  E --> J[Deterministic analysis and D&D rules]
+  F --> K[Read-only RAG]
+  J --> L[Draft or manual handover]
+  K --> L
+  L --> M[Staff review and approval]
+  M --> N[Audit trail]
+  M -. outbound connector disabled pending validation .-> O[Telegram]

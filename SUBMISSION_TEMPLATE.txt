@@ -1,0 +1,2 @@
+Name: [Your full name]
+Capstone 2 repository: https://github.com/[YOUR-USERNAME]/freight-hold-assistant

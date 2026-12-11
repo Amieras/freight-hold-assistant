@@ -1,0 +1,1 @@
+Only masked logs may be stored here. Do not commit raw emails, personal data, prompts containing identifiers, screenshots, exports, PDF text or model request payloads. No runtime log is included in this repository.
